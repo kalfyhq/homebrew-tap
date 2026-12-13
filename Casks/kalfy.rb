@@ -1,8 +1,8 @@
 # Homebrew Cask for Kalfy. Rendered by tools/cask-render.sh (version, url and sha256 come from the release).
 # The rendered file is Casks/kalfy.rb in the public tap repository. Do not edit the rendered copy by hand.
 cask "kalfy" do
-  version "1.0.8-pilot.30"
-  sha256 "4bddfa3dc2930f7b413456817ed07cb4c3cefb192757675d34e3355fbd48c05e"
+  version "1.0.8-pilot.32"
+  sha256 "9371b2cf4896d59bc87421b5a0b627256f9dc91dda2c98b49c377a6d20fc17ef"
 
   url "https://github.com/kalfyhq/kalfy-releases/releases/download/v#{version}/Kalfy-#{version}.dmg"
   name "Kalfy"
